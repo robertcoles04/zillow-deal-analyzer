@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+scraped_data.json
+*.xlsx
+~$*
+.claude/
